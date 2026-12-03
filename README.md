@@ -1,6 +1,5 @@
 # HR-Employee-Analysis-Dashboard
 HR Employee Analysis Dashboard using Microsoft Excel
-# HR Employee Analysis Dashboard
 
 ## Project Overview
 This project is an interactive HR Employee Analysis Dashboard developed using Microsoft Excel. It helps analyze employee data and provides insights into job roles, work experience, salary distribution, and employee statistics.
